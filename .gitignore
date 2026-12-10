@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env*
+!.env.example
+*.log
+.npm-cache/
+.phase1-checkpoint/
+
+.vercel/
+qa/screenshots/
